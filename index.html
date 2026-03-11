@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stefanos Tsirogiannis — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo">ST<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-word">PORTFOLIO</div>
+    <div class="hero-inner container">
+      <div class="hero-text">
+        <p class="hero-eyebrow fade-up" style="--d:0.05s">Rutgers Business School · B.S. Accounting · Class of 2028</p>
+        <h1 class="hero-name fade-up" style="--d:0.2s">Stefanos<br /><em>Tsirogiannis</em></h1>
+        <p class="hero-sub fade-up" style="--d:0.35s">Accounting student &amp; future finance professional.<br/>Soccer referee. Customer service leader.</p>
+        <div class="hero-btns fade-up" style="--d:0.5s">
+          <a href="#experience" class="btn-solid">View Experience</a>
+          <a href="#contact" class="btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap fade-up" style="--d:0.3s">
+        <div class="hero-photo-frame">
+          <img src="stef_pictyure.jpg" alt="Stefanos Tsirogiannis" />
+          <div class="hero-photo-accent"></div>
+        </div>
+        <div class="hero-badge">
+          <span class="pulse-dot"></span> Open to Opportunities
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-bar"><div class="scroll-fill"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="two-col">
+        <div class="col-left">
+          <p class="section-tag reveal">/ About Me</p>
+          <h2 class="section-title reveal">Driven by<br /><em>precision<br />&amp; people.</em></h2>
+        </div>
+        <div class="col-right">
+          <p class="body-text reveal">I'm a Business Accounting student at Rutgers University with a clear focus on accuracy, integrity, and results. Whether processing transactions at Stop &amp; Shop, officiating competitive soccer matches across New Jersey, or studying the fundamentals of finance — I bring the same disciplined, people-first approach to every role.</p>
+          <p class="body-text reveal">Based in Watchung, NJ, I'm building a foundation of real-world experience that will shape my career in accounting and business.</p>
+          <div class="stats-row reveal">
+            <div class="stat">
+              <span class="stat-n">50+</span>
+              <span class="stat-l">Matches Officiated</span>
+            </div>
+            <div class="stat">
+              <span class="stat-n">100%</span>
+              <span class="stat-l">Transaction Accuracy</span>
+            </div>
+            <div class="stat">
+              <span class="stat-n">2028</span>
+              <span class="stat-l">Expected Graduation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <p class="section-tag reveal">/ Experience</p>
+      <h2 class="section-title reveal">Where I've<br /><em>made an impact.</em></h2>
+
+      <div class="exp-list">
+
+        <div class="exp-card reveal">
+          <div class="exp-aside">
+            <span class="exp-date">Dec 2023 – Present</span>
+            <div class="exp-line-v"></div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-head">
+              <span class="exp-icon">🛒</span>
+              <div>
+                <h3 class="exp-role">Cashier</h3>
+                <p class="exp-company">Stop &amp; Shop — Berkeley Heights, NJ</p>
+              </div>
+            </div>
+            <ul class="exp-ul">
+              <li>Processed cash, credit, debit, and EBT transactions with <strong>100% accuracy</strong>, verifying prices and applying discounts.</li>
+              <li>Maintained tidy checkout lanes every 15 minutes, ensuring a smooth, professional shopping environment.</li>
+              <li>Collaborated with team members to boost customer satisfaction by <strong>15%</strong>.</li>
+              <li>Upheld all company safety and service standards, keeping customer comfort the top priority.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-aside">
+            <span class="exp-date">Oct 2023 – Present</span>
+            <div class="exp-line-v"></div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-head">
+              <span class="exp-icon">⚽</span>
+              <div>
+                <h3 class="exp-role">Soccer Referee</h3>
+                <p class="exp-company">United States Soccer Federation (USSF) — Watchung, NJ</p>
+              </div>
+            </div>
+            <ul class="exp-ul">
+              <li>Officiated <strong>50–75 competitive matches</strong> including state-level tournaments across New Jersey.</li>
+              <li>Issued 30+ yellow cards and 10+ red cards to protect player safety and uphold game integrity.</li>
+              <li>Collaborated on VAR reviews, improving game playability by at least <strong>50%</strong>.</li>
+              <li>Issued formal warnings to 25+ disruptive spectators per season to maintain a respectful environment.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-aside">
+            <span class="exp-date">Expected May 2028</span>
+            <div class="exp-line-v"></div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-head">
+              <span class="exp-icon">🎓</span>
+              <div>
+                <h3 class="exp-role">B.S. Accounting</h3>
+                <p class="exp-company">Rutgers Business School — Newark, NJ</p>
+              </div>
+            </div>
+            <ul class="exp-ul">
+              <li>Pursuing a Bachelor of Science in Accounting at Rutgers, The State University of New Jersey.</li>
+              <li>Developing expertise in financial reporting, auditing, taxation, and business management.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <p class="section-tag reveal">/ Skills</p>
+      <h2 class="section-title reveal">What I<br /><em>bring to the table.</em></h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="sk-icon">👥</div>
+          <h4>Leadership &amp; Team Management</h4>
+          <p>Trained and supervised front-end staff to ensure smooth daily operations and excellent customer service.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="sk-icon">🤝</div>
+          <h4>Conflict Resolution</h4>
+          <p>Handled customer complaints and employee concerns calmly, sustaining a positive environment under pressure.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="sk-icon">💰</div>
+          <h4>Cash Handling &amp; Loss Prevention</h4>
+          <p>Managed transactions with 100% accuracy, reconciled registers, and enforced security measures.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="sk-icon">⚖️</div>
+          <h4>Game Management &amp; Decision-Making</h4>
+          <p>Enforced rules impartially and decisively while maintaining authority over competitive matches.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="sk-icon">💬</div>
+          <h4>Communication</h4>
+          <p>Mediated disputes between players, coaches, and spectators professionally in high-stakes situations.</p>
+        </div>
+        <div class="skill-card reveal">
+          <div class="sk-icon">🏃</div>
+          <h4>Physical Endurance &amp; Awareness</h4>
+          <p>Maintained sharp focus and optimal positioning throughout full-length competitive matches.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="two-col contact-two-col">
+        <div class="col-left">
+          <p class="section-tag reveal">/ Contact</p>
+          <h2 class="section-title reveal">Let's<br /><em>connect.</em></h2>
+          <p class="body-text reveal">Open to internships, opportunities, and conversations. Reach out anytime.</p>
+        </div>
+        <div class="col-right contact-right reveal">
+          <a href="mailto:stefanos0406@icloud.com" class="contact-row">
+            <span class="cr-icon">✉</span>
+            <div class="cr-text">
+              <span class="cr-label">Email</span>
+              <span class="cr-val">stefanos0406@icloud.com</span>
+            </div>
+            <span class="cr-arrow">→</span>
+          </a>
+          <a href="tel:2012438299" class="contact-row">
+            <span class="cr-icon">☎</span>
+            <div class="cr-text">
+              <span class="cr-label">Phone</span>
+              <span class="cr-val">(201) 243-8299</span>
+            </div>
+            <span class="cr-arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/stefanos-tsirogiannis-2485ba34a/" target="_blank" rel="noopener" class="contact-row">
+            <span class="cr-icon cr-icon--li">in</span>
+            <div class="cr-text">
+              <span class="cr-label">LinkedIn</span>
+              <span class="cr-val">stefanos-tsirogiannis</span>
+            </div>
+            <span class="cr-arrow">→</span>
+          </a>
+          <a href="mailto:stefanos0406@icloud.com" class="btn-solid contact-cta">Send a Message →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2025 Stefanos Tsirogiannis</span>
+      <span>Watchung, NJ</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
